@@ -4,10 +4,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Radiant | AI Engineer & Software Engineer",
+    default: "Radiant | AI Product Engineer & Software Engineer",
     template: "%s",
   },
-  description: "AI engineer and software engineer building reliable voice agents, financial platforms, and agentic products.",
+  description: "AI product engineer and software engineer building reliable voice agents, financial platforms, and agentic products.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
 };
 
